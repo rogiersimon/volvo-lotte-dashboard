@@ -138,13 +138,13 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);} td.r,th.r{text-align:r
 // (a) ticketsDone/inProgress per blok, (b) log-regel {date,hours,tokens},
 // (c) plannedEnd (streefdatum) en (d) notes. Claude Code kan dit dagelijks doen.
 const DATA = {
-  project:"Volvo Lotte — Scope 1", updated:"2026-10-27",
+  project:"Volvo Lotte — Scope 1", updated:"2026-12-03",
   totalHoursEstimate:471, plannedEnd:"2026-12-15",   // = som van hoursEst per blok (herschat 12-10-2026; oorspronkelijk 1648)
   costPerMln:3,   // € per miljoen tokens (indicatieve API-equivalent; pas aan naar je model/tarief)
   blocks:[
     { name:"Fundament & kern",     ticketsTotal:17, hoursEst:111, ticketsDone:17, inProgress:0 },
-    { name:"Werkplaats",           ticketsTotal:12, hoursEst:156, ticketsDone:8, inProgress:0 },
-    { name:"Voorraad",             ticketsTotal:6,  hoursEst:60,  ticketsDone:0, inProgress:0 },
+    { name:"Werkplaats",           ticketsTotal:12, hoursEst:156, ticketsDone:12, inProgress:0 },
+    { name:"Voorraad",             ticketsTotal:6,  hoursEst:60,  ticketsDone:1, inProgress:1 },
     { name:"Dashboards & inzicht", ticketsTotal:1,  hoursEst:20,  ticketsDone:0, inProgress:0 },
     { name:"Data & oplevering",    ticketsTotal:6,  hoursEst:130, ticketsDone:0, inProgress:0 }
   ],
@@ -160,6 +160,9 @@ const DATA = {
     "Planning: onderdelen blokkeren de planning niet (werk kan al starten); de planning toont de onderdelenstatus en verwachte levering (WPK-07, besluit 20-10). Nieuw ticket 'Pakbon-controle (handmatig)' na WPK-07 toegevoegd aan Werkplaats (±6 u).",
     "Pakbon-controle (WPK-15) afgerond: de monteur controleert pakbonnen bij binnenkomst. Nieuw idee buiten Scope 1: INT-09 leveranciers-artikelen en prijzen (Skandix, Nordicar) — eerst navragen of er een prijslijst/feed is.",
     "Dev-project wordt dagelijks wakker gehouden via GitHub (pauzeerde op 27-10 na een week zonder werk).",
+    "Werkplaats compleet (12/12): budgetbalans (WPK-05), werkoverzicht met PDF-download (WPK-11), budgetmeldingen 80/95% met herinneringen na 3/5/10 werkdagen (WPK-09) en productiviteitsdashboard (OHR-04).",
+    "Voorraad gestart: Auto registreren met verkoopdossier (VRK-02; criterium 'kenteken vult specs' vervangen door controle op bestaande auto). VRK-01 voorraadoverzicht in test. Nieuw ticket VRK-09 consignatie-afspraken (eerst overleg met Alain).",
+    "Actiepunt #13: jsPDF-bibliotheek installeren in de prod-app bij het koppelen aan prod (FND-11).",
     "Streefdatum Scope 1: 15 december 2026 (vastgesteld 12-10)."
   ],
   // log-regel: { date, hours, tokens, tickets } — 'tickets' = cumulatief afgerond aantal die dag (voor velocity)
@@ -181,7 +184,14 @@ const DATA = {
     { date:"2026-10-22", hours:11, tokens:0, tickets:23 },
     { date:"2026-10-23", hours:4, tokens:0, tickets:23 },
     { date:"2026-10-26", hours:5, tokens:0, tickets:23 },
-    { date:"2026-10-27", hours:8, tokens:43159598, tickets:25 }
+    { date:"2026-10-27", hours:8, tokens:43934581, tickets:25 },
+    { date:"2026-11-02", hours:0, tokens:6305364, tickets:25 },
+    { date:"2026-11-11", hours:0, tokens:1596734, tickets:25 },
+    { date:"2026-11-14", hours:0, tokens:7457298, tickets:26 },
+    { date:"2026-11-18", hours:0, tokens:9363019, tickets:26 },
+    { date:"2026-11-24", hours:0, tokens:11802927, tickets:28 },
+    { date:"2026-12-02", hours:0, tokens:14616294, tickets:30 },
+    { date:"2026-12-03", hours:0, tokens:1039212, tickets:30 }
   ]
 };
 // ================= VOORBEELDDATA (illustratie) =================
