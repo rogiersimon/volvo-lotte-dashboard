@@ -138,14 +138,14 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);} td.r,th.r{text-align:r
 // (a) ticketsDone/inProgress per blok, (b) log-regel {date,hours,tokens},
 // (c) plannedEnd (streefdatum) en (d) notes. Claude Code kan dit dagelijks doen.
 const DATA = {
-  project:"Volvo Lotte — Scope 1", updated:"2026-12-03",
+  project:"Volvo Lotte — Scope 1", updated:"2026-12-13",
   totalHoursEstimate:471, plannedEnd:"2026-12-15",   // = som van hoursEst per blok (herschat 12-10-2026; oorspronkelijk 1648)
   costPerMln:3,   // € per miljoen tokens (indicatieve API-equivalent; pas aan naar je model/tarief)
   blocks:[
     { name:"Fundament & kern",     ticketsTotal:17, hoursEst:111, ticketsDone:17, inProgress:0 },
     { name:"Werkplaats",           ticketsTotal:12, hoursEst:156, ticketsDone:12, inProgress:0 },
-    { name:"Voorraad",             ticketsTotal:6,  hoursEst:60,  ticketsDone:1, inProgress:1 },
-    { name:"Dashboards & inzicht", ticketsTotal:1,  hoursEst:20,  ticketsDone:0, inProgress:0 },
+    { name:"Voorraad",             ticketsTotal:6,  hoursEst:60,  ticketsDone:6, inProgress:0 },
+    { name:"Dashboards & inzicht", ticketsTotal:1,  hoursEst:20,  ticketsDone:0, inProgress:1 },
     { name:"Data & oplevering",    ticketsTotal:6,  hoursEst:130, ticketsDone:0, inProgress:0 }
   ],
   notes:[
@@ -161,7 +161,8 @@ const DATA = {
     "Pakbon-controle (WPK-15) afgerond: de monteur controleert pakbonnen bij binnenkomst. Nieuw idee buiten Scope 1: INT-09 leveranciers-artikelen en prijzen (Skandix, Nordicar) — eerst navragen of er een prijslijst/feed is.",
     "Dev-project wordt dagelijks wakker gehouden via GitHub (pauzeerde op 27-10 na een week zonder werk).",
     "Werkplaats compleet (12/12): budgetbalans (WPK-05), werkoverzicht met PDF-download (WPK-11), budgetmeldingen 80/95% met herinneringen na 3/5/10 werkdagen (WPK-09) en productiviteitsdashboard (OHR-04).",
-    "Voorraad gestart: Auto registreren met verkoopdossier (VRK-02; criterium 'kenteken vult specs' vervangen door controle op bestaande auto). VRK-01 voorraadoverzicht in test. Nieuw ticket VRK-12 consignatie-afspraken (eerst overleg met Alain).",
+    "Voorraad compleet (6/6): intake (VRK-02), voorraadoverzicht (VRK-01), verkoopproces als Kanbanbord (VRK-03), kostprijs (VRK-06), dagelijkse accrual via n8n met tariefwijziging vanaf de dag van wijziging (VRK-07) en marge/break-even met kleur in de voorraadlijst (VRK-08). Nieuw ticket VRK-12 consignatie-afspraken (eerst overleg met Alain).",
+    "Eigenaarsdashboard (OVK-01) in test: tegels, omzet-indicatie (excl. Snelstart), werkplaats deze week en attentielijst per rol. Restauratie-tegel volgt met de RES-tickets.",
     "Actiepunt #13: jsPDF-bibliotheek installeren in de prod-app bij het koppelen aan prod (FND-11).",
     "Streefdatum Scope 1: 15 december 2026 (vastgesteld 12-10)."
   ],
